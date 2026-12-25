@@ -1,0 +1,11 @@
+.env
+.env.*
+*.log
+*.pyc
+__pycache__/
+node_modules/
+*.pdf
+*.aux
+*.exe
+*.zip
+build/
